@@ -51,3 +51,13 @@ yourname = "Kevins C";
 console.log(yourname);
 scores.push(42, 36);
 console.log(scores);
+
+function max(arr) {
+  let m = arr[0];
+  for (const n of arr) {
+    if (n > m) m = n;
+  }
+  return m;
+}
+
+console.log("Max:", max(scores));
